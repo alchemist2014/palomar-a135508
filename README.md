@@ -1,5 +1,7 @@
 # Unconditional subcases of McEachen's conjecture for OEIS A135508
 
+Formal verification overview: https://alchemist2014.github.io/verification.html (no manuscript page yet)
+
 Lean 4 proofs of unconditional subcases of McEachen's conjecture (Sep 2025) for the
 sequence of OEIS A135508: x(1) = 1, x(n) = 2 x(n-1) + lcm(x(n-1), n), a(n) = x(n+1)/x(n) - 2.
 The conjecture is: for every prime p with p - 2 not prime, a(p-1) = p.
