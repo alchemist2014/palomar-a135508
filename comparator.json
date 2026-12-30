@@ -1,0 +1,11 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "A135508Research.case_mod_three",
+    "A135508Research.twin",
+    "A135508Research.prime_enters",
+    "A135508Research.eventually_mod"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
